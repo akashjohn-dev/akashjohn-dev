@@ -1,162 +1,121 @@
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=AKASH%20JOHN&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=55"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=AKASH%20JOHN&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=55"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=AKASH%20JOHN&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=55" width="100%" alt="Akash John GitHub Banner"/>
-</picture>
+<!-- HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:334155,100:DB8BB5&height=220&section=header&text=AKASH%20JOHN&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=58" width="100%"/>
 
-# Hey there, I'm Akash John 👋
+# Hi, I'm Akash John 👋
 
-### 💻 Java Full Stack Developer | Software Developer
+### Java Full Stack Developer | Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Building+Modern+Web+Applications;React+JS+%7C+Spring+Boot+%7C+MySQL;Passionate+About+Learning+and+Innovation" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=DB8BB5&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;React+JS+%7C+Spring+Boot+%7C+MySQL;Building+Modern+Web+Applications;Turning+Ideas+Into+Code" />
 
 <br/>
 
 <a href="https://github.com/akashjohndev">
-  <img src="https://komarev.com/ghpvc/?username=akashjohndev&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=akashjohndev&label=PROFILE+VIEWS&color=DB8BB5&style=flat-square" />
 </a>
 <a href="https://github.com/akashjohndev?tab=followers">
-  <img src="https://img.shields.io/github/followers/akashjohndev?style=for-the-badge&color=F8BBD0&labelColor=EF93C4&logo=github&logoColor=white" alt="GitHub Followers"/>
-</a>
-<a href="https://github.com/akashjohndev/[YOUR_FEATURED_REPOSITORY]">
-  <img src="https://img.shields.io/github/stars/akashjohndev/[YOUR_FEATURED_REPOSITORY]?style=for-the-badge&color=FF69B4&labelColor=EF93C4&logo=github&logoColor=white&label=Featured%20Repo%20Stars" alt="Repository Stars"/>
+<img src="https://img.shields.io/github/followers/akashjohndev?label=Followers&style=flat-square&color=334155" />
 </a>
 
 <br/><br/>
 
-**Code. Create. Innovate. Repeat.** ✨
+**Code | Learn | Build | Innovate**
 
 </div>
 
 ---
 
-## 🌸 About Me
+## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="65%" valign="middle">
+Hello! I'm **Akash John**, an aspiring Java Full Stack Developer passionate about building responsive, scalable and user-friendly web applications.
 
-### Hello, World! 👋
-
-I'm **Akash John**, an aspiring Java Full Stack Developer passionate about creating modern, responsive and user-friendly web applications.
-
-- 💻 Interested in Java Full Stack Development.
-- ☕ Working with Core Java and Spring Boot.
-- ⚛️ Building frontend applications using React JS.
+- 💻 Interested in Full Stack Web Development.
+- ☕ Working with Java and Spring Boot.
+- ⚛️ Building interactive interfaces using React JS.
 - 🗄️ Working with MySQL databases.
-- 🔌 Interested in REST API development and integration.
-- 🚀 Developing real-world full-stack projects.
-- 🌱 Continuously learning new technologies.
-- 🎯 Goal: Grow as a professional software developer.
+- 🔌 Developing and integrating REST APIs.
+- 🚀 Building real-world full-stack applications.
+- 🌱 Continuously improving my programming skills.
+- 🎯 Aspiring to become a professional software developer.
 
-<br/>
-
-**"Turning ideas into reality, one line of code at a time."**
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img src="https://github.com/akashjohndev.png" width="190" alt="Akash John GitHub Profile Picture"/>
-
-<br/><br/>
-
-<a href="https://github.com/akashjohndev">
-  <img src="https://img.shields.io/badge/GitHub-Profile-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-</td>
-</tr>
-</table>
+**My goal:** To build meaningful software solutions and grow as a developer.
 
 ---
 
-## 🛠️ Tech Stack & Technologies
+## 🛠️ Technical Skills
 
-<div align="center">
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+</p>
 
-### 💻 Programming Languages
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=light" alt="Programming Languages"/>
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=spring" />
+</p>
 
-### 🎨 Frontend Development
+### Database
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,tailwind&theme=light" alt="Frontend Technologies"/>
+### Tools & IDEs
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,idea,eclipse,vscode,postman" />
+</p>
 
-### ⚙️ Backend Development
+### Additional Technologies
 
-<img src="https://skillicons.dev/icons?i=spring&theme=light" alt="Backend Technologies"/>
-
-### 🗄️ Database
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=light" alt="Database Technologies"/>
-
-### 🔧 Tools & Development Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,eclipse,postman&theme=light" alt="Development Tools"/>
-
-<br/>
-
-**Additional Technologies**
-
-`JDBC` `Servlets` `JSP` `Spring Data JPA` `Hibernate` `REST APIs` `Axios` `Maven` `JWT`
-
-</div>
+`Core Java` `JDBC` `Servlets` `JSP` `Spring Boot`  
+`Spring Data JPA` `Hibernate` `REST APIs` `Axios`  
+`Maven` `JWT Authentication` `MySQL`
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
 ### 1. 🤖 AI Background Remover
 
-An AI-powered full-stack web application designed to remove image backgrounds.
+A full-stack web application that removes image backgrounds using an image-processing API.
 
-**Technologies:** React JS · Java · Spring Boot · MySQL · Axios · REST API
+**Technologies:** React JS | Java | Spring Boot | MySQL | Axios
 
-- React JS frontend.
-- Spring Boot backend.
-- MySQL database integration.
-- Image upload and REST API communication.
-- Responsive user interface.
+- Developed a responsive frontend using React JS.
+- Built backend services using Java and Spring Boot.
+- Integrated MySQL for user data management.
+- Implemented image upload functionality.
+- Integrated REST APIs for background removal.
+- Connected frontend and backend using Axios.
 
-[View Project Repository](https://github.com/akashjohndev/[AI_BACKGROUND_REMOVER_REPO])
+### 2. 🏨 Hotel Booking Management System
 
-<br/>
+A React-based hotel booking application designed to provide a simple and user-friendly booking experience.
 
-### 2. 🍔 Online Food Delivery System
+**Technologies:** React JS | JavaScript | HTML | CSS
 
-A full-stack food ordering application that allows users to explore food items, manage carts and place orders.
+- Developed an interactive hotel booking interface.
+- Implemented room listing and availability display.
+- Created reusable React components.
+- Developed a booking form.
+- Used Local Storage to manage booking information.
 
-**Technologies:** React JS · Vite · Java · Spring Boot · MySQL · JWT
+### 3. 🌦️ Weather Application
 
-- User registration and login.
-- Food listing and cart management.
-- Order checkout functionality.
-- Backend API integration.
-- Authentication using JWT.
+A weather application developed using Java Spring Boot and HTML.
 
-[View Project Repository](https://github.com/akashjohndev/[FOOD_DELIVERY_REPO])
+**Technologies:** Java | Spring Boot | HTML
 
-<br/>
-
-### 3. 🏨 Hotel Booking System
-
-A hotel booking web application developed using React JS.
-
-**Technologies:** React JS · JavaScript · HTML · CSS
-
-- Interactive user interface.
-- Responsive frontend design.
-- Hotel booking interface.
-- Component-based development.
-
-[View Project Repository](https://github.com/akashjohndev/[HOTEL_BOOKING_REPO])
-
-</div>
+- Developed backend services using Spring Boot.
+- Integrated weather-related information processing.
+- Created an HTML-based user interface.
+- Practiced backend development and API integration.
 
 ---
 
@@ -164,59 +123,58 @@ A hotel booking web application developed using React JS.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akashjohndev&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Akash GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akashjohndev&show_icons=true&hide_border=true&theme=transparent&title_color=DB8BB5&icon_color=DB8BB5&text_color=94A3B8" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashjohndev&layout=compact&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=F8BBD0" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=akashjohndev&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0" alt="GitHub Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashjohndev&layout=compact&hide_border=true&theme=transparent&title_color=DB8BB5&text_color=94A3B8" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashjohndev&bg_color=00000000&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=akashjohndev&theme=transparent&hide_border=true&ring=DB8BB5&fire=DB8BB5&currStreakLabel=DB8BB5&sideLabels=94A3B8&dates=94A3B8" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 📈 Contribution Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashjohndev/akashjohndev/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashjohndev/akashjohndev/output/github-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/akashjohndev/akashjohndev/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akashjohndev&bg_color=0D1117&color=DB8BB5&line=DB8BB5&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## 🎯 Current Focus
+
+- Improving Core Java and Object-Oriented Programming.
+- Learning advanced Spring Boot concepts.
+- Practicing React JS development.
+- Building full-stack applications.
+- Strengthening Data Structures and Algorithms.
+- Preparing for Java Full Stack Developer interviews.
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
+
+<a href="https://github.com/akashjohndev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <a href="https://www.linkedin.com/in/akashjohn-dev">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:akashjohn.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**💌 Open to learning, collaboration and exciting developer opportunities!**
+**💼 Open to learning, collaboration and developer opportunities.**
 
 </div>
 
@@ -224,14 +182,10 @@ A hotel booking web application developed using React JS.
 
 <div align="center">
 
-### 💖 Thanks for visiting my GitHub profile!
+### Thanks for visiting my profile! 💖
 
-**If you like my work, don't forget to ⭐ my repositories!**
+**Keep Learning. Keep Building. Keep Growing.**
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&animation=fadeIn" width="100%" alt="Pink Animated Footer"/>
-
-<sub>Designed with ❤️ by Akash John | © 2026</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:334155,100:DB8BB5&height=120&section=footer" width="100%"/>
 
 </div>
